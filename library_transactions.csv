@@ -1,0 +1,882 @@
+transaction_id,book_title
+TXN0001,Data Science Fundamentals
+TXN0001,Python Programming
+TXN0002,Data Science Fundamentals
+TXN0002,Machine Learning Basics
+TXN0002,Python Programming
+TXN0002,Statistics for Data Science
+TXN0003,Data Science Fundamentals
+TXN0003,Machine Learning Basics
+TXN0004,Computer Networks
+TXN0004,Cyber Security Essentials
+TXN0005,Business Management
+TXN0005,Cyber Security Essentials
+TXN0005,Entrepreneurship Basics
+TXN0005,Marketing Principles
+TXN0006,Adventure Stories
+TXN0006,Fantasy Adventures
+TXN0006,HTML and CSS
+TXN0006,Science Fiction
+TXN0007,Adventure Stories
+TXN0007,Fantasy Adventures
+TXN0008,Business Management
+TXN0008,Entrepreneurship Basics
+TXN0008,Marketing Principles
+TXN0009,Computer Networks
+TXN0009,Cyber Security Essentials
+TXN0010,Database Management Systems
+TXN0010,Machine Learning Basics
+TXN0010,Statistics for Data Science
+TXN0011,Data Science Fundamentals
+TXN0011,Python Programming
+TXN0011,Statistics for Data Science
+TXN0012,Business Management
+TXN0012,Entrepreneurship Basics
+TXN0012,Marketing Principles
+TXN0013,HTML and CSS
+TXN0013,JavaScript for Beginners
+TXN0013,Web Development Basics
+TXN0014,Data Science Fundamentals
+TXN0014,Database Management Systems
+TXN0014,Python Programming
+TXN0014,Statistics for Data Science
+TXN0015,Fantasy Adventures
+TXN0015,Science Fiction
+TXN0016,Crime Fiction
+TXN0016,Mystery Novel
+TXN0016,Thriller Stories
+TXN0017,Data Science Fundamentals
+TXN0017,Machine Learning Basics
+TXN0017,Python Programming
+TXN0017,SQL Fundamentals
+TXN0018,Mystery Novel
+TXN0018,Thriller Stories
+TXN0019,Entrepreneurship Basics
+TXN0019,Marketing Principles
+TXN0020,Database Management Systems
+TXN0020,Python Programming
+TXN0020,SQL Fundamentals
+TXN0021,Artificial Intelligence
+TXN0021,Crime Fiction
+TXN0021,Thriller Stories
+TXN0022,Data Science Fundamentals
+TXN0022,Statistics for Data Science
+TXN0023,Data Science Fundamentals
+TXN0023,Python Programming
+TXN0023,Statistics for Data Science
+TXN0024,Computer Networks
+TXN0024,Database Management Systems
+TXN0024,Python Programming
+TXN0024,SQL Fundamentals
+TXN0025,Computer Networks
+TXN0025,Cyber Security Essentials
+TXN0025,Operating Systems
+TXN0026,Database Management Systems
+TXN0026,Python Programming
+TXN0026,SQL Fundamentals
+TXN0027,Database Management Systems
+TXN0027,Python Programming
+TXN0027,SQL Fundamentals
+TXN0028,Data Science Fundamentals
+TXN0028,Python Programming
+TXN0028,Statistics for Data Science
+TXN0029,Linear Algebra
+TXN0029,Machine Learning Basics
+TXN0030,Computer Networks
+TXN0030,Cyber Security Essentials
+TXN0030,Operating Systems
+TXN0031,Data Science Fundamentals
+TXN0031,Python Programming
+TXN0031,Statistics for Data Science
+TXN0032,Python Programming
+TXN0032,SQL Fundamentals
+TXN0033,Data Science Fundamentals
+TXN0033,Python Programming
+TXN0033,Statistics for Data Science
+TXN0034,Computer Networks
+TXN0034,Cyber Security Essentials
+TXN0034,Mystery Novel
+TXN0034,Operating Systems
+TXN0035,Artificial Intelligence
+TXN0035,Machine Learning Basics
+TXN0036,Computer Networks
+TXN0036,Cyber Security Essentials
+TXN0036,Operating Systems
+TXN0037,Adventure Stories
+TXN0037,Fantasy Adventures
+TXN0037,Science Fiction
+TXN0038,Adventure Stories
+TXN0038,Computer Networks
+TXN0038,Cyber Security Essentials
+TXN0038,Operating Systems
+TXN0039,Linear Algebra
+TXN0039,Machine Learning Basics
+TXN0039,Statistics for Data Science
+TXN0039,Web Development Basics
+TXN0040,Data Science Fundamentals
+TXN0040,Database Management Systems
+TXN0040,Machine Learning Basics
+TXN0041,Crime Fiction
+TXN0041,Database Management Systems
+TXN0041,Python Programming
+TXN0041,SQL Fundamentals
+TXN0042,Linear Algebra
+TXN0042,Machine Learning Basics
+TXN0042,Statistics for Data Science
+TXN0043,Adventure Stories
+TXN0043,Science Fiction
+TXN0044,Adventure Stories
+TXN0044,Fantasy Adventures
+TXN0044,Science Fiction
+TXN0045,Python Programming
+TXN0045,Statistics for Data Science
+TXN0046,HTML and CSS
+TXN0046,Web Development Basics
+TXN0047,Database Management Systems
+TXN0047,Python Programming
+TXN0047,SQL Fundamentals
+TXN0048,Python Programming
+TXN0048,Statistics for Data Science
+TXN0049,JavaScript for Beginners
+TXN0049,Web Development Basics
+TXN0050,Data Science Fundamentals
+TXN0050,Machine Learning Basics
+TXN0051,Business Management
+TXN0051,Entrepreneurship Basics
+TXN0052,Computer Networks
+TXN0052,Cyber Security Essentials
+TXN0052,Operating Systems
+TXN0053,HTML and CSS
+TXN0053,JavaScript for Beginners
+TXN0053,Web Development Basics
+TXN0054,Crime Fiction
+TXN0054,Mystery Novel
+TXN0055,Business Management
+TXN0055,Computer Networks
+TXN0055,Cyber Security Essentials
+TXN0056,HTML and CSS
+TXN0056,JavaScript for Beginners
+TXN0056,Web Development Basics
+TXN0057,Linear Algebra
+TXN0057,Machine Learning Basics
+TXN0057,Statistics for Data Science
+TXN0058,Linear Algebra
+TXN0058,Machine Learning Basics
+TXN0058,Statistics for Data Science
+TXN0059,Mystery Novel
+TXN0059,Statistics for Data Science
+TXN0059,Thriller Stories
+TXN0060,Crime Fiction
+TXN0060,Mystery Novel
+TXN0060,Science Fiction
+TXN0060,Thriller Stories
+TXN0061,Data Science Fundamentals
+TXN0061,Linear Algebra
+TXN0061,Machine Learning Basics
+TXN0061,Statistics for Data Science
+TXN0062,Artificial Intelligence
+TXN0062,Data Science Fundamentals
+TXN0062,Machine Learning Basics
+TXN0063,Mystery Novel
+TXN0063,Thriller Stories
+TXN0064,Linear Algebra
+TXN0064,Machine Learning Basics
+TXN0064,Statistics for Data Science
+TXN0065,Computer Networks
+TXN0065,Crime Fiction
+TXN0065,Cyber Security Essentials
+TXN0066,Data Science Fundamentals
+TXN0066,Fantasy Adventures
+TXN0066,Python Programming
+TXN0066,Statistics for Data Science
+TXN0067,Crime Fiction
+TXN0067,Mystery Novel
+TXN0068,Database Management Systems
+TXN0068,Machine Learning Basics
+TXN0068,Python Programming
+TXN0068,SQL Fundamentals
+TXN0069,Database Management Systems
+TXN0069,Python Programming
+TXN0070,Database Management Systems
+TXN0070,Python Programming
+TXN0071,Data Science Fundamentals
+TXN0071,Python Programming
+TXN0072,Crime Fiction
+TXN0072,JavaScript for Beginners
+TXN0072,Mystery Novel
+TXN0072,Thriller Stories
+TXN0073,Data Science Fundamentals
+TXN0073,Database Management Systems
+TXN0073,Machine Learning Basics
+TXN0073,Python Programming
+TXN0074,Crime Fiction
+TXN0074,Mystery Novel
+TXN0074,Thriller Stories
+TXN0075,Linear Algebra
+TXN0075,Machine Learning Basics
+TXN0075,Statistics for Data Science
+TXN0076,Artificial Intelligence
+TXN0076,Data Science Fundamentals
+TXN0076,Machine Learning Basics
+TXN0077,Machine Learning Basics
+TXN0077,Python Programming
+TXN0078,Artificial Intelligence
+TXN0078,HTML and CSS
+TXN0078,Web Development Basics
+TXN0079,JavaScript for Beginners
+TXN0079,Web Development Basics
+TXN0080,HTML and CSS
+TXN0080,Web Development Basics
+TXN0081,Data Science Fundamentals
+TXN0081,Python Programming
+TXN0081,Statistics for Data Science
+TXN0082,Adventure Stories
+TXN0082,Fantasy Adventures
+TXN0082,Science Fiction
+TXN0083,Entrepreneurship Basics
+TXN0083,Machine Learning Basics
+TXN0083,Python Programming
+TXN0083,Science Fiction
+TXN0084,Adventure Stories
+TXN0084,Fantasy Adventures
+TXN0084,Science Fiction
+TXN0085,Artificial Intelligence
+TXN0085,Computer Networks
+TXN0085,Cyber Security Essentials
+TXN0086,Data Science Fundamentals
+TXN0086,Machine Learning Basics
+TXN0086,Python Programming
+TXN0087,HTML and CSS
+TXN0087,JavaScript for Beginners
+TXN0087,Thriller Stories
+TXN0087,Web Development Basics
+TXN0088,Linear Algebra
+TXN0088,Machine Learning Basics
+TXN0088,Statistics for Data Science
+TXN0089,Database Management Systems
+TXN0089,Python Programming
+TXN0089,SQL Fundamentals
+TXN0090,Database Management Systems
+TXN0090,Python Programming
+TXN0090,SQL Fundamentals
+TXN0090,Thriller Stories
+TXN0091,Artificial Intelligence
+TXN0091,Data Science Fundamentals
+TXN0091,Machine Learning Basics
+TXN0092,Data Science Fundamentals
+TXN0092,Machine Learning Basics
+TXN0092,Python Programming
+TXN0092,SQL Fundamentals
+TXN0093,Crime Fiction
+TXN0093,Mystery Novel
+TXN0093,Thriller Stories
+TXN0094,Business Management
+TXN0094,Entrepreneurship Basics
+TXN0094,Marketing Principles
+TXN0095,Python Programming
+TXN0095,Statistics for Data Science
+TXN0096,HTML and CSS
+TXN0096,JavaScript for Beginners
+TXN0096,Web Development Basics
+TXN0097,Machine Learning Basics
+TXN0097,Python Programming
+TXN0098,Business Management
+TXN0098,Entrepreneurship Basics
+TXN0098,Marketing Principles
+TXN0099,Adventure Stories
+TXN0099,Fantasy Adventures
+TXN0099,Science Fiction
+TXN0100,Data Science Fundamentals
+TXN0100,Machine Learning Basics
+TXN0100,Python Programming
+TXN0101,Database Management Systems
+TXN0101,Fantasy Adventures
+TXN0101,Science Fiction
+TXN0102,Data Science Fundamentals
+TXN0102,Python Programming
+TXN0102,Statistics for Data Science
+TXN0103,Computer Networks
+TXN0103,Cyber Security Essentials
+TXN0103,Operating Systems
+TXN0104,Linear Algebra
+TXN0104,Machine Learning Basics
+TXN0104,Statistics for Data Science
+TXN0105,Computer Networks
+TXN0105,Cyber Security Essentials
+TXN0105,Mystery Novel
+TXN0105,Operating Systems
+TXN0106,HTML and CSS
+TXN0106,JavaScript for Beginners
+TXN0106,Web Development Basics
+TXN0107,Business Management
+TXN0107,Entrepreneurship Basics
+TXN0107,Fantasy Adventures
+TXN0107,Marketing Principles
+TXN0108,Crime Fiction
+TXN0108,JavaScript for Beginners
+TXN0108,Web Development Basics
+TXN0109,Data Science Fundamentals
+TXN0109,HTML and CSS
+TXN0109,JavaScript for Beginners
+TXN0109,Machine Learning Basics
+TXN0109,Web Development Basics
+TXN0110,Crime Fiction
+TXN0110,Mystery Novel
+TXN0110,Thriller Stories
+TXN0111,Adventure Stories
+TXN0111,Fantasy Adventures
+TXN0111,Science Fiction
+TXN0112,Data Science Fundamentals
+TXN0112,Machine Learning Basics
+TXN0112,Python Programming
+TXN0113,Data Science Fundamentals
+TXN0113,Machine Learning Basics
+TXN0113,Python Programming
+TXN0114,Adventure Stories
+TXN0114,Fantasy Adventures
+TXN0114,Science Fiction
+TXN0115,HTML and CSS
+TXN0115,JavaScript for Beginners
+TXN0115,Web Development Basics
+TXN0116,Adventure Stories
+TXN0116,Fantasy Adventures
+TXN0116,Science Fiction
+TXN0117,Artificial Intelligence
+TXN0117,Data Science Fundamentals
+TXN0117,Machine Learning Basics
+TXN0118,Computer Networks
+TXN0118,Operating Systems
+TXN0119,Data Science Fundamentals
+TXN0119,Marketing Principles
+TXN0119,Python Programming
+TXN0119,Statistics for Data Science
+TXN0120,Database Management Systems
+TXN0120,HTML and CSS
+TXN0120,Python Programming
+TXN0120,SQL Fundamentals
+TXN0121,Adventure Stories
+TXN0121,Fantasy Adventures
+TXN0122,Computer Networks
+TXN0122,Operating Systems
+TXN0122,Statistics for Data Science
+TXN0123,Data Science Fundamentals
+TXN0123,Machine Learning Basics
+TXN0123,Python Programming
+TXN0124,Data Science Fundamentals
+TXN0124,Machine Learning Basics
+TXN0124,Python Programming
+TXN0125,Data Science Fundamentals
+TXN0125,Python Programming
+TXN0125,Statistics for Data Science
+TXN0125,Web Development Basics
+TXN0126,Crime Fiction
+TXN0126,Mystery Novel
+TXN0127,Adventure Stories
+TXN0127,Artificial Intelligence
+TXN0127,Data Science Fundamentals
+TXN0127,Machine Learning Basics
+TXN0128,Linear Algebra
+TXN0128,Machine Learning Basics
+TXN0128,Statistics for Data Science
+TXN0129,HTML and CSS
+TXN0129,Web Development Basics
+TXN0130,Database Management Systems
+TXN0130,Python Programming
+TXN0130,SQL Fundamentals
+TXN0131,Linear Algebra
+TXN0131,Machine Learning Basics
+TXN0131,Statistics for Data Science
+TXN0132,Crime Fiction
+TXN0132,Mystery Novel
+TXN0133,Business Management
+TXN0133,Marketing Principles
+TXN0134,Artificial Intelligence
+TXN0134,Data Science Fundamentals
+TXN0134,Machine Learning Basics
+TXN0135,Database Management Systems
+TXN0135,Python Programming
+TXN0135,SQL Fundamentals
+TXN0136,Business Management
+TXN0136,Entrepreneurship Basics
+TXN0136,Marketing Principles
+TXN0137,HTML and CSS
+TXN0137,JavaScript for Beginners
+TXN0137,Marketing Principles
+TXN0137,Web Development Basics
+TXN0138,Business Management
+TXN0138,Entrepreneurship Basics
+TXN0138,Marketing Principles
+TXN0139,Business Management
+TXN0139,Data Science Fundamentals
+TXN0139,Entrepreneurship Basics
+TXN0139,Marketing Principles
+TXN0140,Database Management Systems
+TXN0140,Python Programming
+TXN0140,SQL Fundamentals
+TXN0141,Database Management Systems
+TXN0141,Python Programming
+TXN0141,SQL Fundamentals
+TXN0142,HTML and CSS
+TXN0142,JavaScript for Beginners
+TXN0142,Web Development Basics
+TXN0143,Business Management
+TXN0143,Entrepreneurship Basics
+TXN0143,Marketing Principles
+TXN0144,Data Science Fundamentals
+TXN0144,Python Programming
+TXN0145,Linear Algebra
+TXN0145,Machine Learning Basics
+TXN0145,Statistics for Data Science
+TXN0146,Computer Networks
+TXN0146,Cyber Security Essentials
+TXN0146,Operating Systems
+TXN0147,Computer Networks
+TXN0147,Database Management Systems
+TXN0147,SQL Fundamentals
+TXN0148,Artificial Intelligence
+TXN0148,Machine Learning Basics
+TXN0149,Computer Networks
+TXN0149,Cyber Security Essentials
+TXN0149,Operating Systems
+TXN0150,Python Programming
+TXN0150,SQL Fundamentals
+TXN0151,Artificial Intelligence
+TXN0151,Data Science Fundamentals
+TXN0152,Artificial Intelligence
+TXN0152,Data Science Fundamentals
+TXN0152,Machine Learning Basics
+TXN0153,Data Science Fundamentals
+TXN0153,Machine Learning Basics
+TXN0153,Python Programming
+TXN0154,Artificial Intelligence
+TXN0154,Data Science Fundamentals
+TXN0154,Machine Learning Basics
+TXN0155,Data Science Fundamentals
+TXN0155,Python Programming
+TXN0155,Statistics for Data Science
+TXN0156,Data Science Fundamentals
+TXN0156,Database Management Systems
+TXN0156,Python Programming
+TXN0157,Data Science Fundamentals
+TXN0157,Python Programming
+TXN0157,Statistics for Data Science
+TXN0158,Linear Algebra
+TXN0158,Statistics for Data Science
+TXN0159,Database Management Systems
+TXN0159,Python Programming
+TXN0159,SQL Fundamentals
+TXN0160,Data Science Fundamentals
+TXN0160,Linear Algebra
+TXN0160,Statistics for Data Science
+TXN0161,Cyber Security Essentials
+TXN0161,Database Management Systems
+TXN0161,Python Programming
+TXN0161,SQL Fundamentals
+TXN0162,Data Science Fundamentals
+TXN0162,Machine Learning Basics
+TXN0163,Data Science Fundamentals
+TXN0163,Python Programming
+TXN0164,Data Science Fundamentals
+TXN0164,Python Programming
+TXN0164,Statistics for Data Science
+TXN0165,Linear Algebra
+TXN0165,Machine Learning Basics
+TXN0165,Statistics for Data Science
+TXN0166,Cyber Security Essentials
+TXN0166,Operating Systems
+TXN0167,Data Science Fundamentals
+TXN0167,Python Programming
+TXN0168,Database Management Systems
+TXN0168,Python Programming
+TXN0168,SQL Fundamentals
+TXN0169,Adventure Stories
+TXN0169,Fantasy Adventures
+TXN0169,Science Fiction
+TXN0170,Data Science Fundamentals
+TXN0170,Python Programming
+TXN0170,Statistics for Data Science
+TXN0171,Machine Learning Basics
+TXN0171,Statistics for Data Science
+TXN0172,Linear Algebra
+TXN0172,Machine Learning Basics
+TXN0172,Statistics for Data Science
+TXN0172,Thriller Stories
+TXN0173,Machine Learning Basics
+TXN0173,Statistics for Data Science
+TXN0174,Database Management Systems
+TXN0174,SQL Fundamentals
+TXN0175,Data Science Fundamentals
+TXN0175,Python Programming
+TXN0175,Statistics for Data Science
+TXN0176,Data Science Fundamentals
+TXN0176,Python Programming
+TXN0176,Statistics for Data Science
+TXN0177,Database Management Systems
+TXN0177,Python Programming
+TXN0177,SQL Fundamentals
+TXN0178,Data Science Fundamentals
+TXN0178,Machine Learning Basics
+TXN0178,Python Programming
+TXN0179,Adventure Stories
+TXN0179,Fantasy Adventures
+TXN0179,Python Programming
+TXN0179,Science Fiction
+TXN0180,Business Management
+TXN0180,Entrepreneurship Basics
+TXN0180,JavaScript for Beginners
+TXN0180,Marketing Principles
+TXN0181,Business Management
+TXN0181,Entrepreneurship Basics
+TXN0181,Marketing Principles
+TXN0182,Computer Networks
+TXN0182,Operating Systems
+TXN0183,Python Programming
+TXN0183,Statistics for Data Science
+TXN0184,Artificial Intelligence
+TXN0184,Computer Networks
+TXN0184,Data Science Fundamentals
+TXN0184,Machine Learning Basics
+TXN0185,Business Management
+TXN0185,Entrepreneurship Basics
+TXN0185,Marketing Principles
+TXN0186,Database Management Systems
+TXN0186,Python Programming
+TXN0186,SQL Fundamentals
+TXN0187,Business Management
+TXN0187,Data Science Fundamentals
+TXN0187,Entrepreneurship Basics
+TXN0188,Business Management
+TXN0188,Computer Networks
+TXN0188,Cyber Security Essentials
+TXN0188,Operating Systems
+TXN0189,Adventure Stories
+TXN0189,Fantasy Adventures
+TXN0189,Science Fiction
+TXN0190,Machine Learning Basics
+TXN0190,Python Programming
+TXN0191,Business Management
+TXN0191,Entrepreneurship Basics
+TXN0191,Marketing Principles
+TXN0192,Crime Fiction
+TXN0192,Mystery Novel
+TXN0192,Thriller Stories
+TXN0193,Crime Fiction
+TXN0193,Mystery Novel
+TXN0193,Thriller Stories
+TXN0194,Adventure Stories
+TXN0194,Fantasy Adventures
+TXN0194,Mystery Novel
+TXN0195,Adventure Stories
+TXN0195,Fantasy Adventures
+TXN0195,Science Fiction
+TXN0196,Artificial Intelligence
+TXN0196,Data Science Fundamentals
+TXN0196,Machine Learning Basics
+TXN0196,Operating Systems
+TXN0197,Crime Fiction
+TXN0197,Mystery Novel
+TXN0197,Thriller Stories
+TXN0198,Computer Networks
+TXN0198,Crime Fiction
+TXN0198,Cyber Security Essentials
+TXN0198,Operating Systems
+TXN0199,Data Science Fundamentals
+TXN0199,Machine Learning Basics
+TXN0200,Data Science Fundamentals
+TXN0200,Python Programming
+TXN0200,Statistics for Data Science
+TXN0201,Adventure Stories
+TXN0201,Fantasy Adventures
+TXN0201,Science Fiction
+TXN0202,Business Management
+TXN0202,Entrepreneurship Basics
+TXN0202,Marketing Principles
+TXN0203,Database Management Systems
+TXN0203,Python Programming
+TXN0203,SQL Fundamentals
+TXN0204,Data Science Fundamentals
+TXN0204,Python Programming
+TXN0204,Statistics for Data Science
+TXN0205,Artificial Intelligence
+TXN0205,Data Science Fundamentals
+TXN0205,Machine Learning Basics
+TXN0206,Database Management Systems
+TXN0206,Python Programming
+TXN0206,SQL Fundamentals
+TXN0207,Adventure Stories
+TXN0207,Fantasy Adventures
+TXN0207,Science Fiction
+TXN0208,Data Science Fundamentals
+TXN0208,Python Programming
+TXN0208,Statistics for Data Science
+TXN0209,Business Management
+TXN0209,Entrepreneurship Basics
+TXN0209,Marketing Principles
+TXN0210,Entrepreneurship Basics
+TXN0210,Marketing Principles
+TXN0211,Database Management Systems
+TXN0211,Marketing Principles
+TXN0211,Python Programming
+TXN0211,SQL Fundamentals
+TXN0212,Linear Algebra
+TXN0212,Machine Learning Basics
+TXN0213,Database Management Systems
+TXN0213,Python Programming
+TXN0214,Adventure Stories
+TXN0214,Fantasy Adventures
+TXN0214,Science Fiction
+TXN0215,Database Management Systems
+TXN0215,SQL Fundamentals
+TXN0215,Thriller Stories
+TXN0216,Data Science Fundamentals
+TXN0216,Machine Learning Basics
+TXN0216,Python Programming
+TXN0217,Database Management Systems
+TXN0217,Python Programming
+TXN0217,SQL Fundamentals
+TXN0218,HTML and CSS
+TXN0218,JavaScript for Beginners
+TXN0218,Web Development Basics
+TXN0219,Artificial Intelligence
+TXN0219,Data Science Fundamentals
+TXN0219,Machine Learning Basics
+TXN0220,Database Management Systems
+TXN0220,JavaScript for Beginners
+TXN0220,Python Programming
+TXN0220,SQL Fundamentals
+TXN0221,Data Science Fundamentals
+TXN0221,Python Programming
+TXN0221,Statistics for Data Science
+TXN0222,HTML and CSS
+TXN0222,Web Development Basics
+TXN0223,Computer Networks
+TXN0223,Cyber Security Essentials
+TXN0223,Operating Systems
+TXN0224,Business Management
+TXN0224,Entrepreneurship Basics
+TXN0224,Marketing Principles
+TXN0225,Data Science Fundamentals
+TXN0225,Database Management Systems
+TXN0225,Python Programming
+TXN0225,Statistics for Data Science
+TXN0226,Adventure Stories
+TXN0226,Fantasy Adventures
+TXN0226,Science Fiction
+TXN0227,Fantasy Adventures
+TXN0227,JavaScript for Beginners
+TXN0227,Science Fiction
+TXN0228,Database Management Systems
+TXN0228,Python Programming
+TXN0228,SQL Fundamentals
+TXN0229,Data Science Fundamentals
+TXN0229,Python Programming
+TXN0229,Statistics for Data Science
+TXN0230,Computer Networks
+TXN0230,Cyber Security Essentials
+TXN0230,Operating Systems
+TXN0231,Business Management
+TXN0231,Entrepreneurship Basics
+TXN0231,Marketing Principles
+TXN0232,Artificial Intelligence
+TXN0232,Data Science Fundamentals
+TXN0233,Marketing Principles
+TXN0233,Python Programming
+TXN0233,Statistics for Data Science
+TXN0234,Computer Networks
+TXN0234,Cyber Security Essentials
+TXN0234,Operating Systems
+TXN0235,Adventure Stories
+TXN0235,Fantasy Adventures
+TXN0235,Science Fiction
+TXN0236,Database Management Systems
+TXN0236,Marketing Principles
+TXN0236,Python Programming
+TXN0237,Crime Fiction
+TXN0237,Mystery Novel
+TXN0238,Computer Networks
+TXN0238,Mystery Novel
+TXN0238,Thriller Stories
+TXN0239,Entrepreneurship Basics
+TXN0239,Marketing Principles
+TXN0240,Machine Learning Basics
+TXN0240,Python Programming
+TXN0241,Data Science Fundamentals
+TXN0241,Linear Algebra
+TXN0241,Statistics for Data Science
+TXN0242,Crime Fiction
+TXN0242,HTML and CSS
+TXN0242,JavaScript for Beginners
+TXN0242,Science Fiction
+TXN0242,Web Development Basics
+TXN0243,Artificial Intelligence
+TXN0243,Data Science Fundamentals
+TXN0243,Machine Learning Basics
+TXN0244,Machine Learning Basics
+TXN0244,Python Programming
+TXN0245,Machine Learning Basics
+TXN0245,Mystery Novel
+TXN0245,Thriller Stories
+TXN0246,Data Science Fundamentals
+TXN0246,Python Programming
+TXN0246,Statistics for Data Science
+TXN0247,Data Science Fundamentals
+TXN0247,Python Programming
+TXN0247,Statistics for Data Science
+TXN0248,Computer Networks
+TXN0248,Cyber Security Essentials
+TXN0248,Mystery Novel
+TXN0248,Operating Systems
+TXN0249,Adventure Stories
+TXN0249,Fantasy Adventures
+TXN0249,Science Fiction
+TXN0249,Web Development Basics
+TXN0250,Data Science Fundamentals
+TXN0250,Python Programming
+TXN0250,Statistics for Data Science
+TXN0251,Artificial Intelligence
+TXN0251,Machine Learning Basics
+TXN0252,Adventure Stories
+TXN0252,Fantasy Adventures
+TXN0252,Science Fiction
+TXN0253,Linear Algebra
+TXN0253,Machine Learning Basics
+TXN0253,Statistics for Data Science
+TXN0254,Computer Networks
+TXN0254,Cyber Security Essentials
+TXN0254,Marketing Principles
+TXN0254,Operating Systems
+TXN0255,Adventure Stories
+TXN0255,Fantasy Adventures
+TXN0255,Science Fiction
+TXN0256,Data Science Fundamentals
+TXN0256,Python Programming
+TXN0256,Statistics for Data Science
+TXN0257,Artificial Intelligence
+TXN0257,Business Management
+TXN0257,Data Science Fundamentals
+TXN0257,Machine Learning Basics
+TXN0258,Data Science Fundamentals
+TXN0258,Python Programming
+TXN0258,Statistics for Data Science
+TXN0259,Artificial Intelligence
+TXN0259,Data Science Fundamentals
+TXN0259,Machine Learning Basics
+TXN0260,Crime Fiction
+TXN0260,Mystery Novel
+TXN0260,Thriller Stories
+TXN0261,Adventure Stories
+TXN0261,Fantasy Adventures
+TXN0261,Science Fiction
+TXN0262,Linear Algebra
+TXN0262,Machine Learning Basics
+TXN0262,Operating Systems
+TXN0262,Statistics for Data Science
+TXN0263,Entrepreneurship Basics
+TXN0263,Marketing Principles
+TXN0264,Data Science Fundamentals
+TXN0264,Python Programming
+TXN0264,Statistics for Data Science
+TXN0265,Computer Networks
+TXN0265,Cyber Security Essentials
+TXN0265,Operating Systems
+TXN0266,Computer Networks
+TXN0266,Cyber Security Essentials
+TXN0267,Data Science Fundamentals
+TXN0267,Machine Learning Basics
+TXN0268,Artificial Intelligence
+TXN0268,Data Science Fundamentals
+TXN0268,Machine Learning Basics
+TXN0269,Artificial Intelligence
+TXN0269,Data Science Fundamentals
+TXN0269,Machine Learning Basics
+TXN0269,Operating Systems
+TXN0270,HTML and CSS
+TXN0270,JavaScript for Beginners
+TXN0270,Web Development Basics
+TXN0271,Database Management Systems
+TXN0271,Python Programming
+TXN0271,SQL Fundamentals
+TXN0272,Business Management
+TXN0272,Data Science Fundamentals
+TXN0272,Python Programming
+TXN0272,Science Fiction
+TXN0272,Statistics for Data Science
+TXN0273,Database Management Systems
+TXN0273,Python Programming
+TXN0273,SQL Fundamentals
+TXN0274,Fantasy Adventures
+TXN0274,Machine Learning Basics
+TXN0274,Science Fiction
+TXN0275,Linear Algebra
+TXN0275,Machine Learning Basics
+TXN0275,Statistics for Data Science
+TXN0276,Machine Learning Basics
+TXN0276,Statistics for Data Science
+TXN0277,Artificial Intelligence
+TXN0277,Data Science Fundamentals
+TXN0277,Machine Learning Basics
+TXN0278,Business Management
+TXN0278,Entrepreneurship Basics
+TXN0278,Linear Algebra
+TXN0278,Marketing Principles
+TXN0279,HTML and CSS
+TXN0279,JavaScript for Beginners
+TXN0279,Web Development Basics
+TXN0280,Data Science Fundamentals
+TXN0280,Python Programming
+TXN0280,Statistics for Data Science
+TXN0281,Business Management
+TXN0281,Entrepreneurship Basics
+TXN0281,Marketing Principles
+TXN0282,Linear Algebra
+TXN0282,Machine Learning Basics
+TXN0282,Statistics for Data Science
+TXN0283,Adventure Stories
+TXN0283,Fantasy Adventures
+TXN0283,Science Fiction
+TXN0284,Crime Fiction
+TXN0284,Thriller Stories
+TXN0285,Computer Networks
+TXN0285,Operating Systems
+TXN0286,Artificial Intelligence
+TXN0286,Machine Learning Basics
+TXN0286,Operating Systems
+TXN0287,Crime Fiction
+TXN0287,Mystery Novel
+TXN0287,Thriller Stories
+TXN0288,Artificial Intelligence
+TXN0288,Data Science Fundamentals
+TXN0289,Artificial Intelligence
+TXN0289,Data Science Fundamentals
+TXN0289,Machine Learning Basics
+TXN0290,Business Management
+TXN0290,Entrepreneurship Basics
+TXN0290,Marketing Principles
+TXN0291,Linear Algebra
+TXN0291,Machine Learning Basics
+TXN0291,Statistics for Data Science
+TXN0292,Crime Fiction
+TXN0292,Thriller Stories
+TXN0293,Database Management Systems
+TXN0293,Marketing Principles
+TXN0293,Python Programming
+TXN0293,SQL Fundamentals
+TXN0294,Business Management
+TXN0294,Marketing Principles
+TXN0295,Linear Algebra
+TXN0295,Machine Learning Basics
+TXN0295,Statistics for Data Science
+TXN0296,Data Science Fundamentals
+TXN0296,Machine Learning Basics
+TXN0296,Python Programming
+TXN0297,Crime Fiction
+TXN0297,Mystery Novel
+TXN0297,Thriller Stories
+TXN0298,Business Management
+TXN0298,Marketing Principles
+TXN0298,Statistics for Data Science
+TXN0299,Artificial Intelligence
+TXN0299,Machine Learning Basics
+TXN0300,Computer Networks
+TXN0300,Cyber Security Essentials
+TXN0300,Operating Systems

@@ -1,0 +1,58 @@
+support,itemsets
+0.09666666666666666,frozenset({'Adventure Stories'})
+0.1,frozenset({'Artificial Intelligence'})
+0.1,frozenset({'Business Management'})
+0.11,frozenset({'Computer Networks'})
+0.08333333333333333,frozenset({'Crime Fiction'})
+0.09333333333333334,frozenset({'Cyber Security Essentials'})
+0.2866666666666667,frozenset({'Data Science Fundamentals'})
+0.14,frozenset({'Database Management Systems'})
+0.09333333333333334,frozenset({'Entrepreneurship Basics'})
+0.10666666666666667,frozenset({'Fantasy Adventures'})
+0.07,frozenset({'HTML and CSS'})
+0.07,frozenset({'JavaScript for Beginners'})
+0.08666666666666667,frozenset({'Linear Algebra'})
+0.26666666666666666,frozenset({'Machine Learning Basics'})
+0.11666666666666667,frozenset({'Marketing Principles'})
+0.08666666666666667,frozenset({'Mystery Novel'})
+0.09333333333333334,frozenset({'Operating Systems'})
+0.3233333333333333,frozenset({'Python Programming'})
+0.11666666666666667,frozenset({'SQL Fundamentals'})
+0.10666666666666667,frozenset({'Science Fiction'})
+0.22666666666666666,frozenset({'Statistics for Data Science'})
+0.08,frozenset({'Thriller Stories'})
+0.08333333333333333,frozenset({'Web Development Basics'})
+0.08666666666666667,"frozenset({'Adventure Stories', 'Fantasy Adventures'})"
+0.08,"frozenset({'Science Fiction', 'Adventure Stories'})"
+0.07333333333333333,"frozenset({'Artificial Intelligence', 'Data Science Fundamentals'})"
+0.08,"frozenset({'Artificial Intelligence', 'Machine Learning Basics'})"
+0.07666666666666666,"frozenset({'Entrepreneurship Basics', 'Business Management'})"
+0.08,"frozenset({'Business Management', 'Marketing Principles'})"
+0.08333333333333333,"frozenset({'Cyber Security Essentials', 'Computer Networks'})"
+0.07666666666666666,"frozenset({'Computer Networks', 'Operating Systems'})"
+0.056666666666666664,"frozenset({'Mystery Novel', 'Crime Fiction'})"
+0.05,"frozenset({'Thriller Stories', 'Crime Fiction'})"
+0.06666666666666667,"frozenset({'Cyber Security Essentials', 'Operating Systems'})"
+0.13666666666666666,"frozenset({'Data Science Fundamentals', 'Machine Learning Basics'})"
+0.17,"frozenset({'Data Science Fundamentals', 'Python Programming'})"
+0.12,"frozenset({'Statistics for Data Science', 'Data Science Fundamentals'})"
+0.12,"frozenset({'Database Management Systems', 'Python Programming'})"
+0.10333333333333333,"frozenset({'SQL Fundamentals', 'Database Management Systems'})"
+0.08333333333333333,"frozenset({'Entrepreneurship Basics', 'Marketing Principles'})"
+0.09,"frozenset({'Science Fiction', 'Fantasy Adventures'})"
+0.06333333333333334,"frozenset({'HTML and CSS', 'Web Development Basics'})"
+0.056666666666666664,"frozenset({'Web Development Basics', 'JavaScript for Beginners'})"
+0.07333333333333333,"frozenset({'Linear Algebra', 'Machine Learning Basics'})"
+0.07666666666666666,"frozenset({'Statistics for Data Science', 'Linear Algebra'})"
+0.07,"frozenset({'Machine Learning Basics', 'Python Programming'})"
+0.08333333333333333,"frozenset({'Statistics for Data Science', 'Machine Learning Basics'})"
+0.056666666666666664,"frozenset({'Thriller Stories', 'Mystery Novel'})"
+0.10666666666666667,"frozenset({'SQL Fundamentals', 'Python Programming'})"
+0.12333333333333334,"frozenset({'Statistics for Data Science', 'Python Programming'})"
+0.07666666666666666,"frozenset({'Science Fiction', 'Adventure Stories', 'Fantasy Adventures'})"
+0.06333333333333334,"frozenset({'Artificial Intelligence', 'Data Science Fundamentals', 'Machine Learning Basics'})"
+0.07,"frozenset({'Entrepreneurship Basics', 'Business Management', 'Marketing Principles'})"
+0.06333333333333334,"frozenset({'Cyber Security Essentials', 'Computer Networks', 'Operating Systems'})"
+0.10666666666666667,"frozenset({'Statistics for Data Science', 'Data Science Fundamentals', 'Python Programming'})"
+0.09333333333333334,"frozenset({'SQL Fundamentals', 'Database Management Systems', 'Python Programming'})"
+0.06666666666666667,"frozenset({'Statistics for Data Science', 'Linear Algebra', 'Machine Learning Basics'})"
